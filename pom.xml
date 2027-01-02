@@ -176,8 +176,11 @@
                   <flattenMode>oss</flattenMode>
                   <updatePomFile>true</updatePomFile>
                   <pomElements>
+                    <build>keep</build>
                     <dependencyManagement>keep</dependencyManagement>
-                    <parent>expand</parent>
+                    <keepCommentsInPom>true</keepCommentsInPom>
+                    <parent>resolve</parent>
+                    <pluginManagement>keep</pluginManagement>
                     <profiles>keep</profiles>
                     <properties>keep</properties>
                     <repositories>remove</repositories>
